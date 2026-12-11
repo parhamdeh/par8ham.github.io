@@ -92,3 +92,39 @@ if (contactForm) {
     }
   });
 }
+
+// ===== Language Switch (EN / FA) =====
+const langToggle = document.getElementById('langToggle');
+
+function applyLang(lang) {
+  const isFa = lang === 'fa';
+  document.documentElement.setAttribute('dir', isFa ? 'rtl' : 'ltr');
+  document.documentElement.setAttribute('lang', isFa ? 'fa' : 'en');
+
+  document.querySelectorAll('[data-en][data-fa]').forEach((el) => {
+    el.textContent = isFa ? el.getAttribute('data-fa') : el.getAttribute('data-en');
+  });
+
+  document.querySelectorAll('[data-en-placeholder][data-fa-placeholder]').forEach((el) => {
+    el.setAttribute(
+      'placeholder',
+      isFa ? el.getAttribute('data-fa-placeholder') : el.getAttribute('data-en-placeholder')
+    );
+  });
+
+  if (langToggle) {
+    langToggle.textContent = isFa ? 'EN' : 'FA';
+  }
+
+  localStorage.setItem('lang', lang);
+}
+
+const savedLang = localStorage.getItem('lang') || 'en';
+applyLang(savedLang);
+
+if (langToggle) {
+  langToggle.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('lang');
+    applyLang(current === 'fa' ? 'en' : 'fa');
+  });
+}

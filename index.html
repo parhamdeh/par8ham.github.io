@@ -6,34 +6,38 @@
   <title>Parham Dehghan | Backend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <nav class="navbar">
     <div class="logo">Parham.</div>
     <ul class="nav-links" id="navLinks">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="index.html" data-en="Home" data-fa="خانه">Home</a></li>
+      <li><a href="about.html" data-en="About" data-fa="درباره من">About</a></li>
+      <li><a href="projects.html" data-en="Projects" data-fa="پروژه‌ها">Projects</a></li>
+      <li><a href="contact.html" data-en="Contact" data-fa="تماس">Contact</a></li>
     </ul>
     <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Change language">FA</button>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
       <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
     </div>
   </nav>
 
+  <!-- ===== Hero ===== -->
   <section class="hero container">
     <div class="hero-text">
-      <h1>Hi, I'm <span>Parham Dehghan</span></h1>
-      <p class="tagline">
-        Backend Developer building scalable, maintainable, and testable systems
-        with Django, DRF, Flask, and modern engineering practices.
+      <h1 data-en="Hi, I'm " data-fa="سلام، من ">Hi, I'm </h1>
+      <h1><span>Parham Dehghan</span></h1>
+      <p class="tagline"
+         data-en="Backend Developer building scalable, maintainable, and testable systems with Django, DRF, Flask, and modern engineering practices."
+         data-fa="توسعه‌دهنده بک‌اند، سازنده سیستم‌های مقیاس‌پذیر، قابل نگهداری و تست‌پذیر با Django، DRF، Flask و اصول مهندسی مدرن.">
+        Backend Developer building scalable, maintainable, and testable systems with Django, DRF, Flask, and modern engineering practices.
       </p>
       <div class="hero-buttons">
-        <a href="projects.html" class="btn btn-primary">View Projects</a>
-        <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+        <a href="projects.html" class="btn btn-primary" data-en="View Projects" data-fa="مشاهده پروژه‌ها">View Projects</a>
+        <a href="contact.html" class="btn btn-secondary" data-en="Get in Touch" data-fa="تماس با من">Get in Touch</a>
       </div>
     </div>
     <div class="hero-image">
@@ -43,25 +47,25 @@
     </div>
   </section>
 
+  <!-- ===== Professional Summary ===== -->
   <section class="container">
-    <h2 class="section-title">Professional Summary</h2>
-    <p class="section-subtitle">What I care about as an engineer</p>
+    <h2 class="section-title" data-en="Professional Summary" data-fa="خلاصه حرفه‌ای">Professional Summary</h2>
+    <p class="section-subtitle" data-en="What I care about as an engineer" data-fa="آنچه به‌عنوان مهندس برایم مهم است">What I care about as an engineer</p>
     <div class="clay card-pad reveal">
-      <p>
-        My goal is not simply to write code that works, but to build software that is
-        scalable, maintainable, testable, and reliable. I strive to follow software
-        architecture and engineering best practices to design systems that are easy to
-        extend, maintain, and evolve over time.
+      <p data-en="My goal is not simply to write code that works, but to build software that is scalable, maintainable, testable, and reliable. I strive to follow software architecture and engineering best practices to design systems that are easy to extend, maintain, and evolve over time."
+         data-fa="هدف من فقط نوشتن کدی که کار کند نیست؛ بلکه ساختن نرم‌افزاری مقیاس‌پذیر، قابل نگهداری، تست‌پذیر و قابل اعتماد است. تلاش می‌کنم از معماری نرم‌افزار و بهترین شیوه‌های مهندسی پیروی کنم تا سیستم‌هایی طراحی کنم که توسعه، نگهداری و تکامل آن‌ها در طول زمان آسان باشد.">
+        My goal is not simply to write code that works, but to build software that is scalable, maintainable, testable, and reliable. I strive to follow software architecture and engineering best practices to design systems that are easy to extend, maintain, and evolve over time.
       </p>
     </div>
   </section>
 
+  <!-- ===== Core Stack ===== -->
   <section class="container">
-    <h2 class="section-title">Core Stack</h2>
-    <p class="section-subtitle">Technologies I work with</p>
+    <h2 class="section-title" data-en="Core Stack" data-fa="مهارت‌های اصلی">Core Stack</h2>
+    <p class="section-subtitle" data-en="Technologies I work with" data-fa="تکنولوژی‌هایی که با آن‌ها کار می‌کنم">Technologies I work with</p>
     <div class="skills-grid">
       <div class="clay skill-card reveal">
-        <h4>Backend</h4>
+        <h4 data-en="Backend" data-fa="بک‌اند">Backend</h4>
         <div class="skill-tags">
           <span class="tag">Django</span>
           <span class="tag">DRF</span>
@@ -69,34 +73,90 @@
         </div>
       </div>
       <div class="clay skill-card reveal">
-        <h4>Databases</h4>
+        <h4 data-en="Frontend" data-fa="فرانت‌اند">Frontend</h4>
+        <div class="skill-tags">
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+        </div>
+      </div>
+      <div class="clay skill-card reveal">
+        <h4 data-en="Databases" data-fa="دیتابیس‌ها">Databases</h4>
         <div class="skill-tags">
           <span class="tag">PostgreSQL</span>
           <span class="tag">MongoDB</span>
         </div>
       </div>
       <div class="clay skill-card reveal">
-        <h4>Caching & Queues</h4>
+        <h4 data-en="Caching & Queues" data-fa="کش و صف">Caching & Queues</h4>
         <div class="skill-tags">
           <span class="tag">Redis</span>
           <span class="tag">RabbitMQ</span>
           <span class="tag">Celery</span>
         </div>
       </div>
-      <div class="clay skill-card reveal">
-        <h4>DevOps & Testing</h4>
-        <div class="skill-tags">
-          <span class="tag">Docker</span>
-          <span class="tag">Git</span>
-          <span class="tag">Unit Testing</span>
-          <span class="tag">Integration Testing</span>
+    </div>
+  </section>
+
+  <!-- ===== About (compact) ===== -->
+  <section class="container">
+    <h2 class="section-title" data-en="About Me" data-fa="درباره من">About Me</h2>
+    <p class="section-subtitle" data-en="A quick introduction" data-fa="یک معرفی کوتاه">A quick introduction</p>
+    <div class="home-about-grid">
+      <div class="avatar-small">
+        <img src="images/profile.jpg" alt="Parham Dehghan" />
+      </div>
+      <div class="clay card-pad reveal">
+        <p data-en="I'm Parham Dehghan, a backend developer with a B.Sc. in Computer Engineering from Yazd University. I focus on building reliable APIs and well-architected systems using Django, DRF, and Flask. I'm also familiar with React and TypeScript, and I have a solid understanding of System Design."
+           data-fa="من پرهام دهقان هستم، توسعه‌دهنده بک‌اند با مدرک کارشناسی مهندسی کامپیوتر از دانشگاه یزد. تمرکزم روی ساخت APIهای قابل اعتماد و سیستم‌های با معماری درست با Django، DRF و Flask است. با React و TypeScript هم آشنا هستم و درک خوبی از System Design دارم.">
+          I'm Parham Dehghan, a backend developer with a B.Sc. in Computer Engineering from Yazd University. I focus on building reliable APIs and well-architected systems using Django, DRF, and Flask. I'm also familiar with React and TypeScript, and I have a solid understanding of System Design.
+        </p>
+        <div style="margin-top: 16px;">
+          <a href="about.html" class="btn btn-secondary" data-en="Read More" data-fa="بیشتر بخوانید">Read More</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ===== Contact (compact) ===== -->
+  <section class="container">
+    <h2 class="section-title" data-en="Get in Touch" data-fa="تماس با من">Get in Touch</h2>
+    <p class="section-subtitle" data-en="Feel free to reach out" data-fa="خوشحال می‌شوم بشنوم ازت">Feel free to reach out</p>
+    <div class="home-contact-grid">
+      <a href="mailto:parhamdehghan1385@gmail.com" class="clay contact-item reveal">
+        <div class="icon">✉️</div>
+        <div>
+          <div class="label" data-en="Email" data-fa="ایمیل">Email</div>
+          <div class="value">parhamdehghan1385@gmail.com</div>
+        </div>
+      </a>
+      <a href="https://github.com/parhamdeh" target="_blank" rel="noopener" class="clay contact-item reveal">
+        <div class="icon">🐙</div>
+        <div>
+          <div class="label">GitHub</div>
+          <div class="value">github.com/parhamdeh</div>
+        </div>
+      </a>
+      <a href="https://www.linkedin.com/in/parham-dehghan" target="_blank" rel="noopener" class="clay contact-item reveal">
+        <div class="icon">💼</div>
+        <div>
+          <div class="label">LinkedIn</div>
+          <div class="value">parham-dehghan</div>
+        </div>
+      </a>
+      <a href="contact.html" class="clay contact-item reveal">
+        <div class="icon">📝</div>
+        <div>
+          <div class="label" data-en="Contact Page" data-fa="صفحه تماس">Contact Page</div>
+          <div class="value" data-en="Send a message" data-fa="ارسال پیام">Send a message</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
   <footer>
-    © 2026 Parham Dehghan · Built with Claymorphism & GitHub Pages
+    <span data-en="© 2026 Parham Dehghan · Built with Claymorphism & GitHub Pages" data-fa="© ۲۰۲۶ پرهام دهقان · ساخته‌شده با Claymorphism و GitHub Pages">
+      © 2026 Parham Dehghan · Built with Claymorphism & GitHub Pages
+    </span>
   </footer>
 
   <script src="js/script.js"></script>
