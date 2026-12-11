@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Parham Dehghan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Parham.</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <section class="container">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">Feel free to reach out via the form or any channel below</p>
+
+    <!-- Contact Form -->
+    <div class="clay card-pad reveal" style="max-width: 640px; margin: 0 auto 32px;">
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contactForm">
+        <div style="margin-bottom: 16px;">
+          <label for="name" style="display:block; font-size:0.9rem; font-weight:600; margin-bottom:6px;">Name</label>
+          <input type="text" id="name" name="name" required
+            style="width:100%; padding:12px 16px; border:none; border-radius:14px; background:var(--bg-alt); color:var(--text); font-family:inherit; font-size:0.95rem; box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);" />
+        </div>
+        <div style="margin-bottom: 16px;">
+          <label for="email" style="display:block; font-size:0.9rem; font-weight:600; margin-bottom:6px;">Email</label>
+          <input type="email" id="email" name="email" required
+            style="width:100%; padding:12px 16px; border:none; border-radius:14px; background:var(--bg-alt); color:var(--text); font-family:inherit; font-size:0.95rem; box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);" />
+        </div>
+        <div style="margin-bottom: 16px;">
+          <label for="message" style="display:block; font-size:0.9rem; font-weight:600; margin-bottom:6px;">Message</label>
+          <textarea id="message" name="message" rows="5" required
+            style="width:100%; padding:12px 16px; border:none; border-radius:14px; background:var(--bg-alt); color:var(--text); font-family:inherit; font-size:0.95rem; resize:vertical; box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+        <p id="formStatus" style="margin-top:12px; font-size:0.85rem; text-align:center; color:var(--green-600);"></p>
+      </form>
+    </div>
+
+    <div class="contact-grid">
+      <a href="mailto:parhamdehghan1385@gmail.com" class="clay contact-item reveal">
+        <div class="icon">✉️</div>
+        <div>
+          <div class="label">Email</div>
+          <div class="value">parhamdehghan1385@gmail.com</div>
+        </div>
+      </a>
+      <a href="tel:+989913698103" class="clay contact-item reveal">
+        <div class="icon">📞</div>
+        <div>
+          <div class="label">Phone</div>
+          <div class="value">0991 369 8103</div>
+        </div>
+      </a>
+      <a href="https://www.linkedin.com/in/parham-dehghan" target="_blank" rel="noopener" class="clay contact-item reveal">
+        <div class="icon">💼</div>
+        <div>
+          <div class="label">LinkedIn</div>
+          <div class="value">parham-dehghan</div>
+        </div>
+      </a>
+      <a href="https://github.com/parhamdeh" target="_blank" rel="noopener" class="clay contact-item reveal">
+        <div class="icon">🐙</div>
+        <div>
+          <div class="label">GitHub</div>
+          <div class="value">github.com/parhamdeh</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="clay card-pad reveal" style="margin-top: 24px; text-align: center;">
+      <h3>Location</h3>
+      <p>Yazd, Iran</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Parham Dehghan · Built with Claymorphism & GitHub Pages
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
